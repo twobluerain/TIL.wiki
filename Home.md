@@ -6,9 +6,9 @@ Welcome to the TIL wiki!
 ## 리서치 목록
 
 ### 볼트마이크로 https://vaultmicro.notion.site/2ad71bbbe0bf4893935b47ffbaf7c950
-###### 자격요건 : 타인과 원활한 소통 / 배움,공유 의지 / 협업 의지 / git, jira confluence 협업 가능 / API Docs를 보고 스펙대로 개발 가능
-###### 우대사항 : 2년 이하 경력 / React, Next.js 프로젝트 경험 / Canvas, SVG, WebGL, Bodymovin 사용경험 / TDD방식 지향
-###### 업무내용 : 라이브커머스 서비스 개발(쇼피파이 앱) / App 내 신규 웹 오버레이 개발 및 유지보수
+>###### 자격요건 : 타인과 원활한 소통 / 배움,공유 의지 / 협업 의지 / git, jira confluence 협업 가능 / API Docs를 보고 스펙대로 개발 가능
+>###### 우대사항 : 2년 이하 경력 / React, Next.js 프로젝트 경험 / Canvas, SVG, WebGL, Bodymovin 사용경험 / TDD방식 지향
+>###### 업무내용 : 라이브커머스 서비스 개발(쇼피파이 앱) / App 내 신규 웹 오버레이 개발 및 유지보수
 ---
 ### 제타럭스시스템 https://zetalux2779.recruitin.co.kr/jobs/42970605/view
 ###### 자격요건 : Angular / javascript / html5 / css3 가능
@@ -39,7 +39,7 @@ Welcome to the TIL wiki!
 ###### 자격요건 : java / spring boot
 ###### 우대사항 : -
 ###### 업무내용 : -
-
+---
 ### 잉카인터넷
 ###### 자격요건 : Html / Css에 대한 이해도 / React / Vue와 같은 SPA 프레임워크에 대한 이해도 / ES6 이상의 Modern javascript 에 대한 이해도
 ###### 우대사항 : Websocket, Socket.IO 을 이용한 실시간 통신의 경험 / Next.js, Nuxt.js / Typescript 개발 경험 / cross browsing / svn, git 등 협업도구의 경험
