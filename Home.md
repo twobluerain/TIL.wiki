@@ -5,7 +5,7 @@ Welcome to the TIL wiki!
 
 ## 리서치 목록
 
-### 볼트마이크로 https://vaultmicro.notion.site/2ad71bbbe0bf4893935b47ffbaf7c950
+### **볼트마이크로 https://vaultmicro.notion.site/2ad71bbbe0bf4893935b47ffbaf7c950**
 ###### 자격요건 : 타인과 원활한 소통 / 배움,공유 의지 / 협업 의지 / git, jira confluence 협업 가능 / API Docs를 보고 스펙대로 개발 가능
 ###### 우대사항 : 2년 이하 경력 / React, Next.js 프로젝트 경험 / Canvas, SVG, WebGL, Bodymovin 사용경험 / TDD방식 지향
 ###### 업무내용 : 라이브커머스 서비스 개발(쇼피파이 앱) / App 내 신규 웹 오버레이 개발 및 유지보수
