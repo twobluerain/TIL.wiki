@@ -20,7 +20,7 @@ Welcome to the TIL wiki!
 ###### 우대사항 : Spring Boot, Spring Famework 개발 경험자 / Public Cloud 경험자 / MSA 경험자
 ###### 업무내용 : 신규 프로젝트 서비스 기획
 
-### 더커머스 서울 강남구 언주로135길 15(논현동)
+### 더커머스 
 ###### 자격요건 : Python, OOP기반 모듈
 ###### 우대사항 : AWS경험, NoSQL(MongoDB)
 ###### 업무내용 : git jira를 활용한 협업, Cloud, Network 환경 비지니스 로직 개발 
