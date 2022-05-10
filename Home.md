@@ -62,7 +62,7 @@
 
 #	자기소개서
 
-###	뱅크웨어글로벌
+###	뱅크웨어글로벌 https://bankwareglobal.com/bbs/index.php?so_table=career&mode=VIEW&num=14
 
 - 뱅크웨어글로벌에 지원한 동기와 입사 후 이루고 싶은 장기적 목표는 무엇인가요?
 - 모집분야의 비전에 대한 자신의 생각은 어떠한가요?
