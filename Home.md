@@ -15,7 +15,7 @@ Welcome to the TIL wiki!
 ###### 우대사항 : 해당직무 근무경험 / Node.js 가능 / Vue.js, React, Angular 중 1개 이상 가능
 ###### 업무내용 : 웹개발, 프론트엔드(Angular)
 
-### 엔텔스 
+### 엔텔스 서울 강남구 청담동 41-2 금하빌딩 8층
 ###### 자격요건 : Java 가능
 ###### 우대사항 : Spring Boot, Spring Famework 개발 경험자 / Public Cloud 경험자 / MSA 경험자
 ###### 업무내용 : 신규 프로젝트 서비스 기획
@@ -50,7 +50,7 @@ Welcome to the TIL wiki!
 ###### 우대사항 : AWS 시스템 구축 경험 / 플랫폼시스템 개발 및 운영 경험
 ###### 업무내용 : 플랫폼 백엔드 개발
 
-### 다올투자증권
-###### 자격요건 : jsp, java framework 기반 웹 서비스 개발
-###### 우대사항 : 전공자 / IT 자격증 보유자 / 금융 자격증 보유자 / javascript, html5, jQuery, Ajax 경험자 / sql 작성 가능
-###### 업무내용 : 
+_### 다올투자증권_
+_###### 자격요건 : jsp, java framework 기반 웹 서비스 개발_
+_###### 우대사항 : 전공자 / IT 자격증 보유자 / 금융 자격증 보유자 / javascript, html5, jQuery, Ajax 경험자 / sql 작성 가능_
+_###### 업무내용 : 웹 서비스 개발_
