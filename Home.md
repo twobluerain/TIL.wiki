@@ -5,12 +5,12 @@ Welcome to the TIL wiki!
 ---
 ## 리서치 목록
 
-### [볼트마이크로] (https://vaultmicro.notion.site/2ad71bbbe0bf4893935b47ffbaf7c950)
+### 볼트마이크로 (https://vaultmicro.notion.site/2ad71bbbe0bf4893935b47ffbaf7c950)
 >###### 자격요건 : 타인과 원활한 소통 / 배움,공유 의지 / 협업 의지 / git, jira confluence 협업 가능 / API Docs를 보고 스펙대로 개발 가능
 >###### 우대사항 : 2년 이하 경력 / React, Next.js 프로젝트 경험 / Canvas, SVG, WebGL, Bodymovin 사용경험 / TDD방식 지향
 >###### 업무내용 : 라이브커머스 서비스 개발(쇼피파이 앱) / App 내 신규 웹 오버레이 개발 및 유지보수
 ---
-### 제타럭스시스템 https://zetalux2779.recruitin.co.kr/jobs/42970605/view
+### 제타럭스시스템 (https://zetalux2779.recruitin.co.kr/jobs/42970605/view)
 >###### 자격요건 : Angular / javascript / html5 / css3 가능
 >###### 우대사항 : 해당직무 근무경험 / Node.js 가능 / Vue.js, React, Angular 중 1개 이상 가능
 >###### 업무내용 : 웹개발, 프론트엔드(Angular)
@@ -35,7 +35,7 @@ Welcome to the TIL wiki!
 >###### 우대사항 : Big Data 관련 개발 경험 / Open Source 사용 경험 / (Hadoop, Spark, Kafka, Druid, Zookeeper, Nifi 등) / Spring, ORM Framework 등 웹 애플리케이션 개발에 대한 이해 / RDBMS에 대한 이해 / Kubernetes 환경 경험
 >###### 업무내용 : 자사 빅데이터 솔루션 개발 / Spring Framework 기반의 웹 애플리케이션 API 개발 / 빅데이터 오픈소스 이슈 트래킹
 ---
-### [KT ds]  (https://kt.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=84595)
+### KT ds  (https://kt.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=84595)
 >###### 자격요건 : java / spring boot
 >###### 우대사항 : -
 >###### 업무내용 : -
