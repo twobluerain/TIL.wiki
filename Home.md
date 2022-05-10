@@ -50,7 +50,7 @@ Welcome to the TIL wiki!
 ###### 우대사항 : AWS 시스템 구축 경험 / 플랫폼시스템 개발 및 운영 경험
 ###### 업무내용 : 플랫폼 백엔드 개발
 
-_### 다올투자증권_
-_###### 자격요건 : jsp, java framework 기반 웹 서비스 개발_
-_###### 우대사항 : 전공자 / IT 자격증 보유자 / 금융 자격증 보유자 / javascript, html5, jQuery, Ajax 경험자 / sql 작성 가능_
-_###### 업무내용 : 웹 서비스 개발_
+### 다올투자증권
+###### 자격요건 : jsp, java framework 기반 웹 서비스 개발
+###### 우대사항 : 전공자 / IT 자격증 보유자 / 금융 자격증 보유자 / javascript, html5, jQuery, Ajax 경험자 / sql 작성 가능
+###### 업무내용 : 웹 서비스 개발
